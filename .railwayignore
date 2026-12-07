@@ -1,0 +1,8 @@
+client
+uploads
+.vercel
+.env
+.env.*
+*.log
+README.md
+DEPLOYMENT.md
