@@ -2,6 +2,8 @@
 
 A simple, modern file-transfer prototype. Move files between two devices on the same network with a unique link or QR code — no accounts, no cloud storage, no installs for the receiving device.
 
+**Live app:** [quickshare-nine.vercel.app](https://quickshare-nine.vercel.app)
+
 **Stack:** React + Vite · Node.js + Express · Socket.IO · Multer · QRCode · temporary local disk storage
 
 ---
